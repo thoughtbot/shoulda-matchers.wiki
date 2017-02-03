@@ -7,6 +7,7 @@ This is the place where we keep user-maintained documentation.
 If you have advice on using the gem with other gems, feel free to make a new page and add an item here.
 
 * [validation_scopes](https://github.com/thoughtbot/shoulda-matchers/wiki/Testing-validation_scopes)
+* [minitest_matchers-vaccine](https://github.com/thoughtbot/shoulda-matchers/wiki/Usage-with-standard-MiniTest-tests)
 
 ## Tips and tricks
 
