@@ -36,7 +36,7 @@ The test case would look like this:
 
 ````
 include ValidationScopesHelpers
-subject(:obj) { FactoryGirl.build :obj }
+subject(:obj) { FactoryBot.build :obj }
 
 context "regular validation tests" do
   it { is_expected.to validate_presence_of(:name) }
