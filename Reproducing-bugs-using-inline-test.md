@@ -13,7 +13,7 @@ gemfile true do
   gem 'sqlite3'
   gem 'rspec-expectations'
 
-  # TODO: Remember to point to the correct version or reference
+  # TODO: Remember to point to the correct version or Github commit reference
   gem 'activerecord', '~> 5.2'
   # gem 'activemodel'
   gem 'shoulda-matchers', '~> 3.0'
