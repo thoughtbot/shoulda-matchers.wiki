@@ -1,4 +1,4 @@
-Use the [minitest-matchers_vaccine gem](https://github.com/rmm5t/minitest-matchers_vaccine) to make MiniTest understand matchers:
+Use the [minitest-matchers_vaccine gem](https://github.com/rmm5t/minitest-matchers_vaccine) to make Minitest understand matchers:
 
 _Gemfile_:
 ```ruby
@@ -20,7 +20,7 @@ end
 
 _user_test.rb_:
 ```ruby
-class UserTest <  Minitest::Test
+class UserTest < Minitest::Test
   def test_validation
     user = User.new
     assert_must validate_presence_of(:email), user
