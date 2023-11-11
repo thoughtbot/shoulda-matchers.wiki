@@ -2,7 +2,7 @@ If you are using the excellent [validation_scopes](https://github.com/gtd/valida
 
 This can be worked around with a bit of judicious monkey patching in a helper:
 
-````
+```ruby
 module ValidationScopesHelpers
   def rewire_errors_to_warnings(object)
     def object.valid?
@@ -14,7 +14,7 @@ module ValidationScopesHelpers
     end
   end
 end
-````
+```
 
 It's not the prettiest answer to this problem, but it does work! (extracted from here: https://github.com/thoughtbot/shoulda-matchers/issues/779#issuecomment-142329907)
 
@@ -22,7 +22,7 @@ It's not the prettiest answer to this problem, but it does work! (extracted from
 
 Say we want to test the validation in this ActiveRecord object:
 
-````
+```ruby
 class Obj < ActiveRecord::Base
   validates :name, presence: true
 
@@ -30,11 +30,11 @@ class Obj < ActiveRecord::Base
     o.validates :address, presence: true
   end
 end
-````
+```
 
 The test case would look like this:
 
-````
+```ruby
 include ValidationScopesHelpers
 subject(:obj) { FactoryBot.build :obj }
 
@@ -47,4 +47,4 @@ context "validation warning tests" do
 
   it { is_expected.to validate_presence_of(:address) }
 end
-````
+```
